@@ -1,4 +1,6 @@
+import os
 import numpy as np, pandas as pd
+os.makedirs('data', exist_ok=True)
 rng=np.random.default_rng(7)
 n=60
 gio=np.round(rng.uniform(0.5,9,n),1); vang=rng.integers(0,6,n)
