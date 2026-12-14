@@ -14,8 +14,12 @@ Bộ bài thực hành gồm 14 chương trình Python độc lập, dữ liệu
 pip install -r requirements.txt
 ```
 
-## Chạy
-Chạy từ thư mục gốc repository, ví dụ:
+## Tạo dữ liệu và chạy
+Trước tiên, chạy từ thư mục gốc để sinh các CSV trong `data/`:
+```bash
+python gen_data.py
+```
+Sau đó chạy các bài, ví dụ:
 ```bash
 python code/01_linreg.py
 python code/02_gradient_descent.py
